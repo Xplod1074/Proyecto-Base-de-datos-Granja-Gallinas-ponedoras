@@ -118,19 +118,6 @@ app.get("/", (req, res) => {
     );
 });
 
-app.get("/", (req, res) => {
-  res.json({
-    correcto: true,
-    sistema: "Sistema Granja de Gallinas",
-    api: {
-      verificar: "/api/verificar",
-      mysql: "/api/base-datos/verificar",
-      galpones: "/api/galpones",
-      dashboards: "/api/dashboard"
-    }
-  });
-});
-
 app.use(manejarRutaNoEncontrada);
 
 /*
